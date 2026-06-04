@@ -1,0 +1,217 @@
+'r'
+'o'
+'h'
+'i'
+'t'
+'h'
+<Key.space: ' '>
+<Key.ctrl_l: <162>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+'r'
+'o'
+'o'
+'h'
+'h'
+'i'
+'i'
+'t'
+'t'
+'h'
+'h'
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.tab: <9>>
+'r'
+'r'
+'o'
+'o'
+'h'
+'h'
+'i'
+'i'
+'t'
+'t'
+'h'
+'h'
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+<Key.shift: <160>>
+'@'
+'@'
+'0'
+'0'
+'2'
+'2'
+'2'
+'2'
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.tab: <9>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+'\x12'
+'\x12'
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.tab: <9>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+'\x01'
+'\x01'
+<Key.backspace: <8>>
+<Key.backspace: <8>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.tab: <9>>
+<Key.enter: <13>>
+<Key.enter: <13>>
+'r'
+'r'
+'o'
+'o'
+'h'
+'h'
+'i'
+'i'
+'t'
+'t'
+'h'
+'h'
+<Key.shift: <160>>
+<Key.shift: <160>>
+'@'
+'@'
+'0'
+'0'
+'2'
+'2'
+'2'
+'2'
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.tab: <9>>
+'d'
+'d'
+'f'
+'f'
+'s'
+'a'
+'a'
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+'\x03'
+'\x03'
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+'r'
+'o'
+'h'
+'i'
+'t'
+'h'
+<Key.shift: <160>>
+'@'
+'0'
+'2'
+'2'
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+<Key.ctrl_l: <162>>
+'\x03'
+'r'
+'o'
+'h'
+'i'
+'t'
+'h'
+<Key.cmd: <91>>
+'r'
+<Key.cmd: <91>>
+'l'
+<Key.space: ' '>
+<Key.ctrl_l: <162>>
+<Key.alt_l: <164>>
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+'r'
+'o'
+'h'
+'i'
+'t'
+'h'
+<Key.alt_l: <164>>
+<Key.tab: <9>>
+<Key.ctrl_l: <162>>
+'\x03'
